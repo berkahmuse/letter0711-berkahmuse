@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Deterministic entry writer: same bytes on every run.
 """Write a short letter to a future self about one crypto lesson."""
 
 import os
